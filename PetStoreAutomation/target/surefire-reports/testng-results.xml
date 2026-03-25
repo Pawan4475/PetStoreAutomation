@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-09T17:24:02 IST" name="PetSuite" finished-at="2026-03-09T17:24:11 IST" duration-ms="8960">
+    <groups>
+    </groups>
+    <test started-at="2026-03-09T17:24:02 IST" name="PetTest" finished-at="2026-03-09T17:24:11 IST" duration-ms="8960">
+      <class name="api.test.UserTests2">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:api.test.UserTests2@5524cca1]" started-at="2026-03-09T17:24:03 IST" name="setUp" finished-at="2026-03-09T17:24:03 IST" duration-ms="472" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testPostUser()[pri:1, instance:api.test.UserTests2@5524cca1]" started-at="2026-03-09T17:24:03 IST" name="testPostUser" finished-at="2026-03-09T17:24:06 IST" duration-ms="3075" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPostUser -->
+        <test-method signature="testGetUserByName()[pri:2, instance:api.test.UserTests2@5524cca1]" started-at="2026-03-09T17:24:06 IST" name="testGetUserByName" finished-at="2026-03-09T17:24:08 IST" duration-ms="1333" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUserByName -->
+        <test-method signature="testPutUserByName()[pri:3, instance:api.test.UserTests2@5524cca1]" started-at="2026-03-09T17:24:08 IST" name="testPutUserByName" finished-at="2026-03-09T17:24:10 IST" duration-ms="2523" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPutUserByName -->
+        <test-method signature="testDeleteUserByName()[pri:4, instance:api.test.UserTests2@5524cca1]" started-at="2026-03-09T17:24:10 IST" name="testDeleteUserByName" finished-at="2026-03-09T17:24:11 IST" duration-ms="1305" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeleteUserByName -->
+      </class> <!-- api.test.UserTests2 -->
+    </test> <!-- PetTest -->
+  </suite> <!-- PetSuite -->
+</testng-results>

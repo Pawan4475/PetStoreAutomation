@@ -1,0 +1,18 @@
+
+
+<suite name="PetSuite">
+
+    <listeners>
+        <listener class-name="api.utilities.ExtentReportManager"/>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+    </listeners>
+
+    <test name="PetTest">
+        <classes>
+            <class name="api.test.UserTests"/>
+            <class name="api.test.UserTests2"/>
+           
+        </classes>
+    </test>
+
+</suite>

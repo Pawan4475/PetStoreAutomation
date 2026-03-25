@@ -1,0 +1,597 @@
+18:08:09.503 [main] INFO  api.test.UserTests - ************ Creating User ***********
+18:08:12.719 [main] INFO  api.test.UserTests - ************ User is Created ***********
+18:08:12.728 [main] INFO  api.test.UserTests - ************ Reading User ***********
+18:08:14.501 [main] INFO  api.test.UserTests - ************ User Displayed ***********
+18:08:14.505 [main] INFO  api.test.UserTests - ************ Updating User ***********
+18:08:16.966 [main] INFO  api.test.UserTests - ************ User Updated ***********
+18:08:18.600 [main] INFO  api.test.UserTests - ************ Deleting User ***********
+18:08:20.338 [main] INFO  api.test.UserTests - ************ Deleted User ***********
+20:56:04.823 [main] INFO  api.test.UserTests - ************ Creating User ***********
+20:56:08.686 [main] INFO  api.test.UserTests - ************ User is Created ***********
+20:56:08.729 [main] INFO  api.test.UserTests - ************ Reading User ***********
+20:56:10.171 [main] INFO  api.test.UserTests - ************ User Displayed ***********
+20:56:10.177 [main] INFO  api.test.UserTests - ************ Updating User ***********
+20:56:12.132 [main] INFO  api.test.UserTests - ************ User Updated ***********
+20:56:13.622 [main] INFO  api.test.UserTests - ************ Deleting User ***********
+20:56:15.155 [main] INFO  api.test.UserTests - ************ Deleted User ***********
+20:59:53.858 [main] INFO  api.test.UserTests - ************ Creating User ***********
+20:59:57.339 [main] INFO  api.test.UserTests - ************ User is Created ***********
+20:59:57.352 [main] INFO  api.test.UserTests - ************ Reading User ***********
+20:59:59.212 [main] INFO  api.test.UserTests - ************ User Displayed ***********
+20:59:59.218 [main] INFO  api.test.UserTests - ************ Updating User ***********
+21:00:01.182 [main] INFO  api.test.UserTests - ************ User Updated ***********
+21:00:03.307 [main] INFO  api.test.UserTests - ************ Deleting User ***********
+21:00:04.797 [main] INFO  api.test.UserTests - ************ Deleted User ***********
+21:06:30.959 [main] INFO  api.test.UserTests - ************ Creating User ***********
+21:06:34.400 [main] DEBUG api.test.UserTests - Response Status Code: 200
+21:06:34.411 [main] DEBUG api.test.UserTests - Response Body: {"code":200,"type":"unknown","message":"916835004"}
+21:06:34.412 [main] INFO  api.test.UserTests - ************ User is Created ***********
+21:06:34.422 [main] INFO  api.test.UserTests - ************ Reading User ***********
+21:06:36.423 [main] DEBUG api.test.UserTests - Response Status Code: 200
+21:06:36.425 [main] DEBUG api.test.UserTests - Response Body: {"id":916835004,"username":"marlana.beer","email":"arthur.thompson@example.com","password":"7wa7qzwe","phone":"705.498.9355","userStatus":0}
+21:06:36.425 [main] INFO  api.test.UserTests - ************ User Displayed ***********
+21:06:36.431 [main] INFO  api.test.UserTests - ************ Updating User ***********
+21:06:38.238 [main] DEBUG api.test.UserTests - Response Status Code: 405
+21:06:38.238 [main] DEBUG api.test.UserTests - Response Body: <html>
+<head><title>405 Not Allowed</title></head>
+<body>
+<center><h1>405 Not Allowed</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+
+21:06:38.239 [main] INFO  api.test.UserTests - ************ User Updated ***********
+21:06:39.453 [main] INFO  api.test.UserTests - ************ Creating User ***********
+21:06:40.014 [main] INFO  api.test.UserTests - ************ Deleting User ***********
+21:06:41.337 [main] DEBUG api.test.UserTests - Response Status Code: 200
+21:06:41.338 [main] DEBUG api.test.UserTests - Response Body: {"code":200,"type":"unknown","message":"marlana.beer"}
+21:06:41.339 [main] INFO  api.test.UserTests - ************ Delet User ***********
+21:06:42.932 [main] DEBUG api.test.UserTests - Response Status Code: 200
+21:06:42.956 [main] DEBUG api.test.UserTests - Response Body: {"code":200,"type":"unknown","message":"916835004"}
+21:06:42.956 [main] INFO  api.test.UserTests - ************ User is Created ***********
+21:06:42.989 [main] INFO  api.test.UserTests - ************ Reading User ***********
+21:06:44.720 [main] DEBUG api.test.UserTests - Response Status Code: 200
+21:06:44.720 [main] DEBUG api.test.UserTests - Response Body: {"id":916835004,"username":"lore.lemke","email":"cody.flatley@example.com","password":"ucoh4y89","phone":"306-721-3924","userStatus":0}
+21:06:44.722 [main] INFO  api.test.UserTests - ************ User Displayed ***********
+21:06:44.733 [main] INFO  api.test.UserTests - ************ Updating User ***********
+21:06:46.449 [main] DEBUG api.test.UserTests - Response Status Code: 405
+21:06:46.449 [main] DEBUG api.test.UserTests - Response Body: <html>
+<head><title>405 Not Allowed</title></head>
+<body>
+<center><h1>405 Not Allowed</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+
+21:06:46.449 [main] INFO  api.test.UserTests - ************ User Updated ***********
+21:06:47.910 [main] INFO  api.test.UserTests - ************ Deleting User ***********
+21:06:49.636 [main] DEBUG api.test.UserTests - Response Status Code: 200
+21:06:49.636 [main] DEBUG api.test.UserTests - Response Body: {"code":200,"type":"unknown","message":"lore.lemke"}
+21:06:49.636 [main] INFO  api.test.UserTests - ************ Delet User ***********
+21:56:09.168 [main] INFO  api.test.UserTests - ************ Creating User ***********
+21:56:12.994 [main] DEBUG api.test.UserTests - Response Status Code: 200
+21:56:13.005 [main] DEBUG api.test.UserTests - Response Body: {"code":200,"type":"unknown","message":"2128169374"}
+21:56:13.006 [main] INFO  api.test.UserTests - ************ User is Created ***********
+21:56:13.074 [main] INFO  api.test.UserTests - ************ Reading User ***********
+21:56:14.787 [main] DEBUG api.test.UserTests - Response Status Code: 200
+21:56:14.788 [main] DEBUG api.test.UserTests - Response Body: {"id":2128169374,"username":"rueben.ferry","email":"kirk.reichel@example.com","password":"5goqp3mn5","phone":"539.781.6221","userStatus":0}
+21:56:14.788 [main] INFO  api.test.UserTests - ************ User Displayed ***********
+21:56:14.805 [main] INFO  api.test.UserTests - ************ Updating User ***********
+21:56:16.338 [main] DEBUG api.test.UserTests - Response Status Code: 405
+21:56:16.339 [main] DEBUG api.test.UserTests - Response Body: <html>
+<head><title>405 Not Allowed</title></head>
+<body>
+<center><h1>405 Not Allowed</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+
+21:56:16.339 [main] INFO  api.test.UserTests - ************ User Updated ***********
+21:56:17.792 [main] INFO  api.test.UserTests - ************ Deleting User ***********
+21:56:19.307 [main] DEBUG api.test.UserTests - Response Status Code: 200
+21:56:19.308 [main] DEBUG api.test.UserTests - Response Body: {"code":200,"type":"unknown","message":"rueben.ferry"}
+21:56:19.309 [main] INFO  api.test.UserTests - ************ Delet User ***********
+21:57:10.237 [main] INFO  api.test.UserTests - ************ Creating User ***********
+21:57:13.919 [main] DEBUG api.test.UserTests - Response Status Code: 200
+21:57:13.932 [main] DEBUG api.test.UserTests - Response Body: {"code":200,"type":"unknown","message":"914171926"}
+21:57:13.932 [main] INFO  api.test.UserTests - ************ User is Created ***********
+21:57:14.024 [main] INFO  api.test.UserTests - ************ Reading User ***********
+21:57:15.530 [main] DEBUG api.test.UserTests - Response Status Code: 200
+21:57:15.532 [main] DEBUG api.test.UserTests - Response Body: {"id":914171926,"username":"bong.senger","email":"gino.schmitt@example.com","password":"zdsox8sfi","phone":"144-734-5536","userStatus":0}
+21:57:15.532 [main] INFO  api.test.UserTests - ************ User Displayed ***********
+21:57:15.547 [main] INFO  api.test.UserTests - ************ Updating User ***********
+21:57:16.845 [main] DEBUG api.test.UserTests - Response Status Code: 405
+21:57:16.846 [main] DEBUG api.test.UserTests - Response Body: <html>
+<head><title>405 Not Allowed</title></head>
+<body>
+<center><h1>405 Not Allowed</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+
+21:57:16.847 [main] INFO  api.test.UserTests - ************ User Updated ***********
+21:57:18.293 [main] INFO  api.test.UserTests - ************ Deleting User ***********
+21:57:19.709 [main] DEBUG api.test.UserTests - Response Status Code: 200
+21:57:19.710 [main] DEBUG api.test.UserTests - Response Body: {"code":200,"type":"unknown","message":"bong.senger"}
+21:57:19.710 [main] INFO  api.test.UserTests - ************ Delet User ***********
+22:00:25.328 [main] INFO  api.test.UserTests - ************ Creating User ***********
+22:00:29.197 [main] DEBUG api.test.UserTests - Response Status Code: 200
+22:00:29.207 [main] DEBUG api.test.UserTests - Response Body: {"code":200,"type":"unknown","message":"1880869198"}
+22:00:29.207 [main] INFO  api.test.UserTests - ************ User is Created ***********
+22:00:29.296 [main] INFO  api.test.UserTests - ************ Reading User ***********
+22:00:30.690 [main] DEBUG api.test.UserTests - Response Status Code: 200
+22:00:30.691 [main] DEBUG api.test.UserTests - Response Body: {"id":1880869198,"username":"vashti.schulist","email":"junie.stanton@example.com","password":"ax0m82p","phone":"180-191-7364","userStatus":0}
+22:00:30.691 [main] INFO  api.test.UserTests - ************ User Displayed ***********
+22:00:30.702 [main] INFO  api.test.UserTests - ************ Updating User ***********
+22:00:32.151 [main] DEBUG api.test.UserTests - Response Status Code: 405
+22:00:32.152 [main] DEBUG api.test.UserTests - Response Body: <html>
+<head><title>405 Not Allowed</title></head>
+<body>
+<center><h1>405 Not Allowed</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+
+22:00:32.152 [main] INFO  api.test.UserTests - ************ User Updated ***********
+22:00:33.697 [main] INFO  api.test.UserTests - ************ Deleting User ***********
+22:00:35.090 [main] DEBUG api.test.UserTests - Response Status Code: 200
+22:00:35.092 [main] DEBUG api.test.UserTests - Response Body: {"code":200,"type":"unknown","message":"vashti.schulist"}
+22:00:35.092 [main] INFO  api.test.UserTests - ************ Delet User ***********
+12:12:11.638 [main] INFO  api.test.UserTests - ************ Creating User ***********
+12:12:16.800 [main] DEBUG api.test.UserTests - Response Status Code: 200
+12:12:16.814 [main] DEBUG api.test.UserTests - Response Body: {"code":200,"type":"unknown","message":"277149580"}
+12:12:16.814 [main] INFO  api.test.UserTests - ************ User is Created ***********
+12:12:16.934 [main] INFO  api.test.UserTests - ************ Reading User ***********
+12:12:18.302 [main] DEBUG api.test.UserTests - Response Status Code: 200
+12:12:18.304 [main] DEBUG api.test.UserTests - Response Body: {"id":277149580,"username":"sabine.harvey","email":"trent.cruickshank@example.com","password":"wvodad2r","phone":"1-315-012-4636","userStatus":0}
+12:12:18.304 [main] INFO  api.test.UserTests - ************ User Displayed ***********
+12:12:18.313 [main] INFO  api.test.UserTests - ************ Updating User ***********
+12:12:19.581 [main] DEBUG api.test.UserTests - Response Status Code: 405
+12:12:19.582 [main] DEBUG api.test.UserTests - Response Body: <html>
+<head><title>405 Not Allowed</title></head>
+<body>
+<center><h1>405 Not Allowed</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+
+12:12:19.582 [main] INFO  api.test.UserTests - ************ User Updated ***********
+12:12:20.889 [main] INFO  api.test.UserTests - ************ Deleting User ***********
+12:12:22.192 [main] DEBUG api.test.UserTests - Response Status Code: 200
+12:12:22.193 [main] DEBUG api.test.UserTests - Response Body: {"code":200,"type":"unknown","message":"sabine.harvey"}
+12:12:22.193 [main] INFO  api.test.UserTests - ************ Delet User ***********
+12:18:10.948 [main] INFO  api.test.UserTests - ************ Creating User ***********
+12:18:14.453 [main] DEBUG api.test.UserTests - Response Status Code: 200
+12:18:14.466 [main] DEBUG api.test.UserTests - Response Body: {"code":200,"type":"unknown","message":"1955566523"}
+12:18:14.466 [main] INFO  api.test.UserTests - ************ User is Created ***********
+12:18:14.546 [main] INFO  api.test.UserTests - ************ Reading User ***********
+12:18:15.871 [main] DEBUG api.test.UserTests - Response Status Code: 200
+12:18:15.872 [main] DEBUG api.test.UserTests - Response Body: {"id":1955566523,"username":"flo.olson","email":"sebastian.walker@example.com","password":"0xvfs","phone":"725.648.4627","userStatus":0}
+12:18:15.872 [main] INFO  api.test.UserTests - ************ User Displayed ***********
+12:18:15.885 [main] INFO  api.test.UserTests - ************ Updating User ***********
+12:18:17.145 [main] DEBUG api.test.UserTests - Response Status Code: 405
+12:18:17.145 [main] DEBUG api.test.UserTests - Response Body: <html>
+<head><title>405 Not Allowed</title></head>
+<body>
+<center><h1>405 Not Allowed</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+
+12:18:17.145 [main] INFO  api.test.UserTests - ************ User Updated ***********
+12:18:18.515 [main] INFO  api.test.UserTests - ************ Deleting User ***********
+12:18:19.815 [main] DEBUG api.test.UserTests - Response Status Code: 200
+12:18:19.815 [main] DEBUG api.test.UserTests - Response Body: {"code":200,"type":"unknown","message":"flo.olson"}
+12:18:19.816 [main] INFO  api.test.UserTests - ************ Delet User ***********
+13:37:40.951 [main] INFO  api.test.UserTests2 - ************ Creating User ***********
+13:37:44.616 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+13:37:44.630 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"67985650"}
+13:37:44.630 [main] INFO  api.test.UserTests2 - ************ User is Created ***********
+13:37:44.732 [main] INFO  api.test.UserTests2 - ************ Reading User ***********
+13:37:44.748 [main] INFO  api.test.UserTests2 - ************ Updating User ***********
+13:37:44.760 [main] INFO  api.test.UserTests2 - ************ Deleting User ***********
+13:37:46.109 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+13:37:46.111 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"cherrie.bartoletti"}
+13:37:46.115 [main] INFO  api.test.UserTests2 - ************ Delet User ***********
+13:38:57.924 [main] INFO  api.test.UserTests2 - ************ Creating User ***********
+13:39:01.416 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+13:39:01.430 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"796168203"}
+13:39:01.430 [main] INFO  api.test.UserTests2 - ************ User is Created ***********
+13:39:01.514 [main] INFO  api.test.UserTests2 - ************ Reading User ***********
+13:39:01.524 [main] INFO  api.test.UserTests2 - ************ Updating User ***********
+13:39:01.531 [main] INFO  api.test.UserTests2 - ************ Deleting User ***********
+13:39:02.835 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+13:39:02.836 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"donald.blanda"}
+13:39:02.842 [main] INFO  api.test.UserTests2 - ************ Delet User ***********
+13:41:34.432 [main] INFO  api.test.UserTests2 - ************ Creating User ***********
+13:41:37.842 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+13:41:37.856 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"1039245740"}
+13:41:37.856 [main] INFO  api.test.UserTests2 - ************ User is Created ***********
+13:41:37.953 [main] INFO  api.test.UserTests2 - ************ Reading User ***********
+13:41:39.265 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+13:41:39.265 [main] DEBUG api.test.UserTests2 - Response Body: {"id":1039245740,"username":"elvis.torphy","email":"pasquale.bahringer@example.com","password":"g2vnmk15","phone":"(332) 388-2758","userStatus":0}
+13:41:39.265 [main] INFO  api.test.UserTests2 - ************ User Displayed ***********
+13:41:39.274 [main] INFO  api.test.UserTests2 - ************ Updating User ***********
+13:41:39.282 [main] INFO  api.test.UserTests2 - ************ Deleting User ***********
+13:41:40.587 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+13:41:40.587 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"elvis.torphy"}
+13:41:40.591 [main] INFO  api.test.UserTests2 - ************ Delet User ***********
+13:42:46.615 [main] INFO  api.test.UserTests2 - ************ Creating User ***********
+13:42:50.168 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+13:42:50.182 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"796168203"}
+13:42:50.183 [main] INFO  api.test.UserTests2 - ************ User is Created ***********
+13:42:50.265 [main] INFO  api.test.UserTests2 - ************ Reading User ***********
+13:42:51.592 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+13:42:51.594 [main] DEBUG api.test.UserTests2 - Response Body: {"id":796168203,"username":"quentin.johns","email":"gay.nolan@example.com","password":"hfm5cl8","phone":"448-736-6873","userStatus":0}
+13:42:51.594 [main] INFO  api.test.UserTests2 - ************ User Displayed ***********
+13:42:51.604 [main] INFO  api.test.UserTests2 - ************ Updating User ***********
+13:42:52.914 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+13:42:52.915 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"796168203"}
+13:42:52.915 [main] INFO  api.test.UserTests2 - ************ User Updated ***********
+13:42:54.299 [main] INFO  api.test.UserTests2 - ************ Deleting User ***********
+13:42:55.585 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+13:42:55.587 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"quentin.johns"}
+13:42:55.587 [main] INFO  api.test.UserTests2 - ************ Delet User ***********
+13:52:01.654 [main] INFO  api.test.UserTests - ************ Creating User ***********
+13:52:06.406 [main] DEBUG api.test.UserTests - Response Status Code: 200
+13:52:06.420 [main] DEBUG api.test.UserTests - Response Body: {"code":200,"type":"unknown","message":"2062184524"}
+13:52:06.420 [main] INFO  api.test.UserTests - ************ User is Created ***********
+13:52:06.431 [main] INFO  api.test.UserTests - ************ Reading User ***********
+13:52:07.717 [main] DEBUG api.test.UserTests - Response Status Code: 200
+13:52:07.718 [main] DEBUG api.test.UserTests - Response Body: {"id":2062184524,"username":"whitney.murazik","email":"morton.armstrong@example.com","password":"ojvoc","phone":"433-786-2343","userStatus":0}
+13:52:07.718 [main] INFO  api.test.UserTests - ************ User Displayed ***********
+13:52:07.723 [main] INFO  api.test.UserTests - ************ Updating User ***********
+13:52:09.007 [main] DEBUG api.test.UserTests - Response Status Code: 405
+13:52:09.008 [main] DEBUG api.test.UserTests - Response Body: <html>
+<head><title>405 Not Allowed</title></head>
+<body>
+<center><h1>405 Not Allowed</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+
+13:52:09.008 [main] INFO  api.test.UserTests - ************ User Updated ***********
+13:52:10.257 [main] INFO  api.test.UserTests - ************ Deleting User ***********
+13:52:11.486 [main] DEBUG api.test.UserTests - Response Status Code: 200
+13:52:11.487 [main] DEBUG api.test.UserTests - Response Body: {"code":200,"type":"unknown","message":"whitney.murazik"}
+13:52:11.487 [main] INFO  api.test.UserTests - ************ Delet User ***********
+13:54:51.148 [main] INFO  api.test.UserTests - ************ Creating User ***********
+13:54:54.623 [main] DEBUG api.test.UserTests - Response Status Code: 200
+13:54:54.634 [main] DEBUG api.test.UserTests - Response Body: {"code":200,"type":"unknown","message":"506518405"}
+13:54:54.634 [main] INFO  api.test.UserTests - ************ User is Created ***********
+13:54:54.649 [main] INFO  api.test.UserTests - ************ Reading User ***********
+13:54:55.879 [main] DEBUG api.test.UserTests - Response Status Code: 200
+13:54:55.880 [main] DEBUG api.test.UserTests - Response Body: {"id":506518405,"username":"contessa.keebler","email":"darnell.von@example.com","password":"kx4in0dvx","phone":"059-647-0947","userStatus":0}
+13:54:55.881 [main] INFO  api.test.UserTests - ************ User Displayed ***********
+13:54:55.887 [main] INFO  api.test.UserTests - ************ Updating User ***********
+13:54:57.145 [main] DEBUG api.test.UserTests - Response Status Code: 405
+13:54:57.146 [main] DEBUG api.test.UserTests - Response Body: <html>
+<head><title>405 Not Allowed</title></head>
+<body>
+<center><h1>405 Not Allowed</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+
+13:54:57.146 [main] INFO  api.test.UserTests - ************ User Updated ***********
+13:54:58.424 [main] INFO  api.test.UserTests - ************ Deleting User ***********
+13:54:59.716 [main] DEBUG api.test.UserTests - Response Status Code: 200
+13:54:59.717 [main] DEBUG api.test.UserTests - Response Body: {"code":200,"type":"unknown","message":"contessa.keebler"}
+13:54:59.717 [main] INFO  api.test.UserTests - ************ Delet User ***********
+13:56:38.106 [main] INFO  api.test.UserTests - ************ Creating User ***********
+13:56:41.459 [main] DEBUG api.test.UserTests - Response Status Code: 200
+13:56:41.470 [main] DEBUG api.test.UserTests - Response Body: {"code":200,"type":"unknown","message":"2100048989"}
+13:56:41.471 [main] INFO  api.test.UserTests - ************ User is Created ***********
+13:56:41.479 [main] INFO  api.test.UserTests - ************ Reading User ***********
+13:56:42.791 [main] DEBUG api.test.UserTests - Response Status Code: 200
+13:56:42.791 [main] DEBUG api.test.UserTests - Response Body: {"id":2100048989,"username":"shayne.harris","email":"elliot.koss@example.com","password":"qcvjam82","phone":"674.007.1609","userStatus":0}
+13:56:42.791 [main] INFO  api.test.UserTests - ************ User Displayed ***********
+13:56:42.795 [main] INFO  api.test.UserTests - ************ Updating User ***********
+13:56:44.077 [main] DEBUG api.test.UserTests - Response Status Code: 405
+13:56:44.078 [main] DEBUG api.test.UserTests - Response Body: <html>
+<head><title>405 Not Allowed</title></head>
+<body>
+<center><h1>405 Not Allowed</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+
+13:56:44.078 [main] INFO  api.test.UserTests - ************ User Updated ***********
+13:56:45.357 [main] INFO  api.test.UserTests - ************ Deleting User ***********
+13:56:46.617 [main] DEBUG api.test.UserTests - Response Status Code: 200
+13:56:46.618 [main] DEBUG api.test.UserTests - Response Body: {"code":200,"type":"unknown","message":"shayne.harris"}
+13:56:46.619 [main] INFO  api.test.UserTests - ************ Delet User ***********
+13:58:42.794 [main] INFO  api.test.UserTests2 - ************ Creating User ***********
+13:58:45.701 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+13:58:45.712 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"201677908"}
+13:58:45.712 [main] INFO  api.test.UserTests2 - ************ User is Created ***********
+13:58:45.767 [main] INFO  api.test.UserTests2 - ************ Reading User ***********
+13:58:47.034 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+13:58:47.035 [main] DEBUG api.test.UserTests2 - Response Body: {"id":201677908,"username":"marcos.lowe","email":"cassie.vandervort@example.com","password":"tnawm","phone":"1-203-669-0689","userStatus":0}
+13:58:47.035 [main] INFO  api.test.UserTests2 - ************ User Displayed ***********
+13:58:47.046 [main] INFO  api.test.UserTests2 - ************ Updating User ***********
+13:58:48.323 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+13:58:48.324 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"201677908"}
+13:58:48.324 [main] INFO  api.test.UserTests2 - ************ User Updated ***********
+13:58:49.602 [main] INFO  api.test.UserTests2 - ************ Deleting User ***********
+13:58:50.847 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+13:58:50.848 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"marcos.lowe"}
+13:58:50.848 [main] INFO  api.test.UserTests2 - ************ Delet User ***********
+14:36:35.858 [main] INFO  api.test.UserTests2 - ************ Creating User ***********
+14:36:38.721 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+14:36:38.733 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"1302725372"}
+14:36:38.733 [main] INFO  api.test.UserTests2 - ************ User is Created ***********
+14:36:38.789 [main] INFO  api.test.UserTests2 - ************ Reading User ***********
+14:36:40.105 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+14:36:40.105 [main] DEBUG api.test.UserTests2 - Response Body: {"id":1302725372,"username":"tim.romaguera","email":"ilda.will@example.com","password":"e73ajxaw","phone":"1-287-835-0041","userStatus":0}
+14:36:40.106 [main] INFO  api.test.UserTests2 - ************ User Displayed ***********
+14:36:40.111 [main] INFO  api.test.UserTests2 - ************ Updating User ***********
+14:36:41.381 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+14:36:41.382 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"1302725372"}
+14:36:41.382 [main] INFO  api.test.UserTests2 - ************ User Updated ***********
+14:36:42.634 [main] INFO  api.test.UserTests2 - ************ Deleting User ***********
+14:36:43.906 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+14:36:43.906 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"tim.romaguera"}
+14:36:43.906 [main] INFO  api.test.UserTests2 - ************ Delet User ***********
+15:37:31.221 [main] INFO  api.test.UserTests2 - ************ Creating User ***********
+15:37:34.348 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+15:37:34.359 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"201677908"}
+15:37:34.359 [main] INFO  api.test.UserTests2 - ************ User is Created ***********
+15:37:34.417 [main] INFO  api.test.UserTests2 - ************ Reading User ***********
+15:37:35.758 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+15:37:35.759 [main] DEBUG api.test.UserTests2 - Response Body: {"id":201677908,"username":"shad.smitham","email":"carlene.legros@example.com","password":"7e3uf","phone":"(526) 755-0473","userStatus":0}
+15:37:35.759 [main] INFO  api.test.UserTests2 - ************ User Displayed ***********
+15:37:35.766 [main] INFO  api.test.UserTests2 - ************ Updating User ***********
+15:37:37.076 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+15:37:37.078 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"201677908"}
+15:37:37.078 [main] INFO  api.test.UserTests2 - ************ User Updated ***********
+15:37:38.346 [main] INFO  api.test.UserTests2 - ************ Deleting User ***********
+15:37:39.634 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+15:37:39.635 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"shad.smitham"}
+15:37:39.635 [main] INFO  api.test.UserTests2 - ************ Delet User ***********
+15:53:27.204 [main] INFO  api.test.UserTests2 - ************ Creating User ***********
+15:53:30.194 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+15:53:30.207 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"294658299"}
+15:53:30.211 [main] INFO  api.test.UserTests2 - ************ User is Created ***********
+15:53:30.297 [main] INFO  api.test.UserTests2 - ************ Reading User ***********
+15:53:31.614 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+15:53:31.614 [main] DEBUG api.test.UserTests2 - Response Body: {"id":294658299,"username":"sidney.schiller","email":"vance.ferry@example.com","password":"ms1gvuq2h","phone":"(045) 228-1183","userStatus":0}
+15:53:31.614 [main] INFO  api.test.UserTests2 - ************ User Displayed ***********
+15:53:31.624 [main] INFO  api.test.UserTests2 - ************ Updating User ***********
+15:53:32.934 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+15:53:32.937 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"294658299"}
+15:53:32.937 [main] INFO  api.test.UserTests2 - ************ User Updated ***********
+15:53:34.263 [main] INFO  api.test.UserTests2 - ************ Deleting User ***********
+15:53:35.583 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+15:53:35.584 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"sidney.schiller"}
+15:53:35.584 [main] INFO  api.test.UserTests2 - ************ Delet User ***********
+17:06:32.673 [main] INFO  api.test.UserTests2 - ************ Creating User ***********
+17:06:35.632 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+17:06:35.641 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"201677908"}
+17:06:35.641 [main] INFO  api.test.UserTests2 - ************ User is Created ***********
+17:06:35.700 [main] INFO  api.test.UserTests2 - ************ Reading User ***********
+17:06:37.006 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+17:06:37.007 [main] DEBUG api.test.UserTests2 - Response Body: {"id":201677908,"username":"terese.pacocha","email":"robert.ernser@example.com","password":"gmobx","phone":"(741) 456-4729","userStatus":0}
+17:06:37.007 [main] INFO  api.test.UserTests2 - ************ User Displayed ***********
+17:06:37.015 [main] INFO  api.test.UserTests2 - ************ Updating User ***********
+17:06:38.287 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+17:06:38.288 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"201677908"}
+17:06:38.289 [main] INFO  api.test.UserTests2 - ************ User Updated ***********
+17:06:39.565 [main] INFO  api.test.UserTests2 - ************ Deleting User ***********
+17:06:40.828 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+17:06:40.829 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"terese.pacocha"}
+17:06:40.829 [main] INFO  api.test.UserTests2 - ************ Delet User ***********
+17:08:02.488 [main] INFO  api.test.UserTests2 - ************ Creating User ***********
+17:08:05.423 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+17:08:05.428 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"294658299"}
+17:08:05.428 [main] INFO  api.test.UserTests2 - ************ User is Created ***********
+17:08:05.489 [main] INFO  api.test.UserTests2 - ************ Reading User ***********
+17:08:06.783 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+17:08:06.783 [main] DEBUG api.test.UserTests2 - Response Body: {"id":294658299,"username":"jerald.carter","email":"patrick.wolf@example.com","password":"0rf4kz","phone":"517-229-9413","userStatus":0}
+17:08:06.783 [main] INFO  api.test.UserTests2 - ************ User Displayed ***********
+17:08:06.799 [main] INFO  api.test.UserTests2 - ************ Updating User ***********
+17:08:08.090 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+17:08:08.092 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"294658299"}
+17:08:08.092 [main] INFO  api.test.UserTests2 - ************ User Updated ***********
+17:08:09.383 [main] INFO  api.test.UserTests2 - ************ Deleting User ***********
+17:08:10.660 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+17:08:10.660 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"jerald.carter"}
+17:08:10.660 [main] INFO  api.test.UserTests2 - ************ Delet User ***********
+17:17:26.307 [main] INFO  api.test.UserTests2 - ************ Creating User ***********
+17:17:30.068 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+17:17:30.096 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"713898436"}
+17:17:30.096 [main] INFO  api.test.UserTests2 - ************ User is Created ***********
+17:17:30.265 [main] INFO  api.test.UserTests2 - ************ Reading User ***********
+17:17:31.630 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+17:17:31.632 [main] DEBUG api.test.UserTests2 - Response Body: {"id":713898436,"username":"aldo.kuhlman","email":"rick.skiles@example.com","password":"bw6ga","phone":"044-393-8053","userStatus":0}
+17:17:31.632 [main] INFO  api.test.UserTests2 - ************ User Displayed ***********
+17:17:31.651 [main] INFO  api.test.UserTests2 - ************ Updating User ***********
+17:17:32.948 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+17:17:32.950 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"713898436"}
+17:17:32.952 [main] INFO  api.test.UserTests2 - ************ User Updated ***********
+17:17:34.295 [main] INFO  api.test.UserTests2 - ************ Deleting User ***********
+17:17:35.573 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+17:17:35.573 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"aldo.kuhlman"}
+17:17:35.573 [main] INFO  api.test.UserTests2 - ************ Delet User ***********
+17:22:34.548 [main] INFO  api.test.UserTests2 - ************ Creating User ***********
+17:22:37.523 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+17:22:37.536 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"713898436"}
+17:22:37.536 [main] INFO  api.test.UserTests2 - ************ User is Created ***********
+17:22:37.593 [main] INFO  api.test.UserTests2 - ************ Reading User ***********
+17:22:38.909 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+17:22:38.910 [main] DEBUG api.test.UserTests2 - Response Body: {"id":713898436,"username":"fransisca.gutmann","email":"zenia.steuber@example.com","password":"2vjfi","phone":"1-667-303-8373","userStatus":0}
+17:22:38.910 [main] INFO  api.test.UserTests2 - ************ User Displayed ***********
+17:22:38.919 [main] INFO  api.test.UserTests2 - ************ Updating User ***********
+17:22:40.171 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+17:22:40.172 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"713898436"}
+17:22:40.172 [main] INFO  api.test.UserTests2 - ************ User Updated ***********
+17:22:41.477 [main] INFO  api.test.UserTests2 - ************ Deleting User ***********
+17:22:42.756 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+17:22:42.757 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"fransisca.gutmann"}
+17:22:42.758 [main] INFO  api.test.UserTests2 - ************ Delet User ***********
+17:24:03.653 [main] INFO  api.test.UserTests2 - ************ Creating User ***********
+17:24:06.684 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+17:24:06.693 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"635611994"}
+17:24:06.694 [main] INFO  api.test.UserTests2 - ************ User is Created ***********
+17:24:06.750 [main] INFO  api.test.UserTests2 - ************ Reading User ***********
+17:24:08.078 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+17:24:08.080 [main] DEBUG api.test.UserTests2 - Response Body: {"id":635611994,"username":"george.runte","email":"carmen.wuckert@example.com","password":"je1m2hrz","phone":"763-535-4126","userStatus":0}
+17:24:08.080 [main] INFO  api.test.UserTests2 - ************ User Displayed ***********
+17:24:08.091 [main] INFO  api.test.UserTests2 - ************ Updating User ***********
+17:24:09.327 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+17:24:09.328 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"635611994"}
+17:24:09.329 [main] INFO  api.test.UserTests2 - ************ User Updated ***********
+17:24:10.626 [main] INFO  api.test.UserTests2 - ************ Deleting User ***********
+17:24:11.924 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+17:24:11.926 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"george.runte"}
+17:24:11.927 [main] INFO  api.test.UserTests2 - ************ Delet User ***********
+22:13:56.845 [main] INFO  api.test.UserTests2 - ************ Creating User ***********
+22:13:59.659 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+22:13:59.670 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"1618984457"}
+22:13:59.670 [main] INFO  api.test.UserTests2 - ************ User is Created ***********
+22:13:59.737 [main] INFO  api.test.UserTests2 - ************ Reading User ***********
+22:14:01.101 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+22:14:01.103 [main] DEBUG api.test.UserTests2 - Response Body: {"id":1618984457,"username":"roseanna.hammes","email":"raleigh.treutel@example.com","password":"ucaq1u","phone":"254.074.3218","userStatus":0}
+22:14:01.103 [main] INFO  api.test.UserTests2 - ************ User Displayed ***********
+22:14:01.110 [main] INFO  api.test.UserTests2 - ************ Updating User ***********
+22:14:02.698 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+22:14:02.699 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"1618984457"}
+22:14:02.699 [main] INFO  api.test.UserTests2 - ************ User Updated ***********
+22:14:04.098 [main] INFO  api.test.UserTests2 - ************ Deleting User ***********
+22:14:05.669 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+22:14:05.669 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"roseanna.hammes"}
+22:14:05.669 [main] INFO  api.test.UserTests2 - ************ Delet User ***********
+22:17:59.157 [main] INFO  api.test.UserTests2 - ************ Creating User ***********
+22:18:02.016 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+22:18:02.028 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"1618984457"}
+22:18:02.029 [main] INFO  api.test.UserTests2 - ************ User is Created ***********
+22:18:02.091 [main] INFO  api.test.UserTests2 - ************ Reading User ***********
+22:18:03.293 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+22:18:03.295 [main] DEBUG api.test.UserTests2 - Response Body: {"id":1618984457,"username":"anton.crooks","email":"michael.schroeder@example.com","password":"bq9awpmbh","phone":"523-681-0311","userStatus":0}
+22:18:03.295 [main] INFO  api.test.UserTests2 - ************ User Displayed ***********
+22:18:03.303 [main] INFO  api.test.UserTests2 - ************ Updating User ***********
+22:18:04.502 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+22:18:04.502 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"1618984457"}
+22:18:04.503 [main] INFO  api.test.UserTests2 - ************ User Updated ***********
+22:18:05.704 [main] INFO  api.test.UserTests2 - ************ Deleting User ***********
+22:18:06.892 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+22:18:06.894 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"anton.crooks"}
+22:18:06.894 [main] INFO  api.test.UserTests2 - ************ Delet User ***********
+22:19:09.962 [main] INFO  api.test.UserTests2 - ************ Creating User ***********
+22:19:13.213 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+22:19:13.222 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"1618984457"}
+22:19:13.222 [main] INFO  api.test.UserTests2 - ************ User is Created ***********
+22:19:13.281 [main] INFO  api.test.UserTests2 - ************ Reading User ***********
+22:19:15.127 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+22:19:15.128 [main] DEBUG api.test.UserTests2 - Response Body: {"id":1618984457,"username":"pricilla.gutkowski","email":"raylene.dickens@example.com","password":"ha95ab","phone":"(300) 566-8940","userStatus":0}
+22:19:15.129 [main] INFO  api.test.UserTests2 - ************ User Displayed ***********
+22:19:15.138 [main] INFO  api.test.UserTests2 - ************ Updating User ***********
+22:19:16.579 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+22:19:16.580 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"1618984457"}
+22:19:16.580 [main] INFO  api.test.UserTests2 - ************ User Updated ***********
+22:19:18.180 [main] INFO  api.test.UserTests2 - ************ Deleting User ***********
+22:19:19.939 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+22:19:19.939 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"pricilla.gutkowski"}
+22:19:19.940 [main] INFO  api.test.UserTests2 - ************ Delet User ***********
+22:20:57.985 [main] INFO  api.test.UserTests - ************ Creating User ***********
+22:21:01.449 [main] DEBUG api.test.UserTests - Response Status Code: 200
+22:21:01.460 [main] DEBUG api.test.UserTests - Response Body: {"code":200,"type":"unknown","message":"1979080261"}
+22:21:01.460 [main] INFO  api.test.UserTests - ************ User is Created ***********
+22:21:01.515 [main] INFO  api.test.UserTests - ************ Reading User ***********
+22:21:02.955 [main] DEBUG api.test.UserTests - Response Status Code: 200
+22:21:02.956 [main] DEBUG api.test.UserTests - Response Body: {"id":1979080261,"username":"son.leffler","email":"vanita.runolfsson@example.com","password":"yn75m","phone":"(863) 695-9947","userStatus":0}
+22:21:02.957 [main] INFO  api.test.UserTests - ************ User Displayed ***********
+22:21:02.965 [main] INFO  api.test.UserTests - ************ Updating User ***********
+22:21:04.697 [main] DEBUG api.test.UserTests - Response Status Code: 405
+22:21:04.698 [main] DEBUG api.test.UserTests - Response Body: <html>
+<head><title>405 Not Allowed</title></head>
+<body>
+<center><h1>405 Not Allowed</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+
+22:21:04.698 [main] INFO  api.test.UserTests - ************ User Updated ***********
+22:21:06.192 [main] INFO  api.test.UserTests - ************ Deleting User ***********
+22:21:07.562 [main] DEBUG api.test.UserTests - Response Status Code: 200
+22:21:07.563 [main] DEBUG api.test.UserTests - Response Body: {"code":200,"type":"unknown","message":"son.leffler"}
+22:21:07.563 [main] INFO  api.test.UserTests - ************ Delet User ***********
+22:21:07.612 [main] INFO  api.test.UserTests2 - ************ Creating User ***********
+22:21:09.304 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+22:21:09.305 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"857865061"}
+22:21:09.306 [main] INFO  api.test.UserTests2 - ************ User is Created ***********
+22:21:09.312 [main] INFO  api.test.UserTests2 - ************ Reading User ***********
+22:21:10.804 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+22:21:10.805 [main] DEBUG api.test.UserTests2 - Response Body: {"id":857865061,"username":"audria.hansen","email":"yetta.okon@example.com","password":"ht1dmqd","phone":"1-973-439-8755","userStatus":0}
+22:21:10.805 [main] INFO  api.test.UserTests2 - ************ User Displayed ***********
+22:21:10.813 [main] INFO  api.test.UserTests2 - ************ Updating User ***********
+22:21:12.171 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+22:21:12.172 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"857865061"}
+22:21:12.172 [main] INFO  api.test.UserTests2 - ************ User Updated ***********
+22:21:14.021 [main] INFO  api.test.UserTests2 - ************ Deleting User ***********
+22:21:15.294 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+22:21:15.295 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"audria.hansen"}
+22:21:15.296 [main] INFO  api.test.UserTests2 - ************ Delet User ***********
+22:23:39.231 [main] INFO  api.test.UserTests - ************ Creating User ***********
+22:23:42.097 [main] DEBUG api.test.UserTests - Response Status Code: 200
+22:23:42.111 [main] DEBUG api.test.UserTests - Response Body: {"code":200,"type":"unknown","message":"1979080261"}
+22:23:42.111 [main] INFO  api.test.UserTests - ************ User is Created ***********
+22:23:42.169 [main] INFO  api.test.UserTests - ************ Reading User ***********
+22:23:43.548 [main] DEBUG api.test.UserTests - Response Status Code: 200
+22:23:43.549 [main] DEBUG api.test.UserTests - Response Body: {"id":1979080261,"username":"cecil.mclaughlin","email":"robin.block@example.com","password":"g14bo5u95","phone":"1-624-908-7663","userStatus":0}
+22:23:43.549 [main] INFO  api.test.UserTests - ************ User Displayed ***********
+22:23:43.558 [main] INFO  api.test.UserTests - ************ Updating User ***********
+22:23:44.748 [main] DEBUG api.test.UserTests - Response Status Code: 405
+22:23:44.749 [main] DEBUG api.test.UserTests - Response Body: <html>
+<head><title>405 Not Allowed</title></head>
+<body>
+<center><h1>405 Not Allowed</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+
+22:23:44.749 [main] INFO  api.test.UserTests - ************ User Updated ***********
+22:23:46.024 [main] INFO  api.test.UserTests - ************ Deleting User ***********
+22:23:47.207 [main] DEBUG api.test.UserTests - Response Status Code: 200
+22:23:47.207 [main] DEBUG api.test.UserTests - Response Body: {"code":200,"type":"unknown","message":"cecil.mclaughlin"}
+22:23:47.208 [main] INFO  api.test.UserTests - ************ Delet User ***********
+22:23:47.245 [main] INFO  api.test.UserTests2 - ************ Creating User ***********
+22:23:48.454 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+22:23:48.455 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"1920110923"}
+22:23:48.455 [main] INFO  api.test.UserTests2 - ************ User is Created ***********
+22:23:48.461 [main] INFO  api.test.UserTests2 - ************ Reading User ***********
+22:23:49.665 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+22:23:49.666 [main] DEBUG api.test.UserTests2 - Response Body: {"id":1920110923,"username":"louie.rippin","email":"mikel.welch@example.com","password":"64b53kf","phone":"702.765.4111","userStatus":0}
+22:23:49.667 [main] INFO  api.test.UserTests2 - ************ User Displayed ***********
+22:23:49.673 [main] INFO  api.test.UserTests2 - ************ Updating User ***********
+22:23:50.894 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+22:23:50.907 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"1920110923"}
+22:23:50.907 [main] INFO  api.test.UserTests2 - ************ User Updated ***********
+22:23:52.434 [main] INFO  api.test.UserTests2 - ************ Deleting User ***********
+22:23:53.656 [main] DEBUG api.test.UserTests2 - Response Status Code: 200
+22:23:53.657 [main] DEBUG api.test.UserTests2 - Response Body: {"code":200,"type":"unknown","message":"louie.rippin"}
+22:23:53.657 [main] INFO  api.test.UserTests2 - ************ Delet User ***********
+18:30:04.604 [main] INFO  api.test.UserTests - ************ Creating User ***********
+18:30:08.483 [main] DEBUG api.test.UserTests - Response Status Code: 200
+18:30:08.494 [main] DEBUG api.test.UserTests - Response Body: {"code":200,"type":"unknown","message":"1016856028"}
+18:30:08.495 [main] INFO  api.test.UserTests - ************ User is Created ***********
+18:30:08.570 [main] INFO  api.test.UserTests - ************ Reading User ***********
+18:30:09.913 [main] DEBUG api.test.UserTests - Response Status Code: 200
+18:30:09.914 [main] DEBUG api.test.UserTests - Response Body: {"id":1016856028,"username":"salina.emmerich","email":"pat.braun@example.com","password":"rnga3x67d","phone":"(868) 818-3488","userStatus":0}
+18:30:09.914 [main] INFO  api.test.UserTests - ************ User Displayed ***********
+18:30:09.921 [main] INFO  api.test.UserTests - ************ Updating User ***********
+18:30:11.241 [main] DEBUG api.test.UserTests - Response Status Code: 405
+18:30:11.242 [main] DEBUG api.test.UserTests - Response Body: <html>
+<head><title>405 Not Allowed</title></head>
+<body>
+<center><h1>405 Not Allowed</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+
+18:30:11.242 [main] INFO  api.test.UserTests - ************ User Updated ***********
+18:30:12.585 [main] INFO  api.test.UserTests - ************ Deleting User ***********
+18:30:14.005 [main] DEBUG api.test.UserTests - Response Status Code: 200
+18:30:14.006 [main] DEBUG api.test.UserTests - Response Body: {"code":200,"type":"unknown","message":"salina.emmerich"}
+18:30:14.006 [main] INFO  api.test.UserTests - ************ Delet User ***********
+18:30:14.041 [main] INFO  api.test.UserTests2 - ************ Creating User ***********
