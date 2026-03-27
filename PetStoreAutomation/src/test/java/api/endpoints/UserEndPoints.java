@@ -42,13 +42,13 @@ public class UserEndPoints {
 	}
 	
 	
-	public static Response updateUser(String userName, User payload)
+	public static Response updateUser(String username, User payload)
 	{
 		
 		Response respose=given()
 		.contentType(ContentType.JSON)
 		.accept(ContentType.JSON)
-		.pathParam("username", userName)
+		.pathParam("username", username)
 		.body(payload)
 		
 		

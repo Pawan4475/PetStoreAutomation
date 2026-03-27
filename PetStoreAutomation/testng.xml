@@ -3,7 +3,7 @@
 <suite name="PetSuite">
 
     <listeners>
-        <listener class-name="api.utilities.ExtentReportManager"/>
+        
         <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
     </listeners>
 

@@ -1,6 +1,7 @@
 package api.test;
 
 import org.apache.logging.log4j.LogManager;
+
 import org.apache.logging.log4j.Logger;
 import org.testng.Assert;
 import org.testng.annotations.AfterSuite;
@@ -12,10 +13,11 @@ import com.github.javafaker.Faker;
 import api.endpoints.UserEndPoints;
 import api.endpoints.UserEndPoints2;
 import api.payload.User;
-import api.utilities.AllureAutomator;
+
 import io.restassured.http.ContentType;
 import io.restassured.response.Response;
-
+import io.qameta.allure.Step;
+import io.qameta.allure.Allure;
 public class UserTests2 {
 
 	Faker faker;
@@ -46,7 +48,7 @@ public class UserTests2 {
 	@Test(priority=1)
 	public void testPostUser()
 	{
-		
+		Allure.step("Creating User API call");
 		logger.info("************ Creating User ***********");
 		Response response=UserEndPoints2.createUser(userPayload);
 		
@@ -118,16 +120,7 @@ public class UserTests2 {
 	logger.info("************ Delet User ***********");
 	}
 	
-	@Test(priority=5)
-	  @AfterSuite
-	    public void generateReport() {
-
-	        String reportPath = "allure-results";
-
-	        System.out.println("Test Suite Finished. Generating Allure Report...");
-
-	        AllureAutomator.runAllureCommand(reportPath);
-	    }
+	
 	}
 	
 

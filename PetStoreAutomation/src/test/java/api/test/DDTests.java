@@ -12,18 +12,18 @@ public class DDTests {
 
     
     @Test(priority=1, dataProvider="Data", dataProviderClass=DataProviders.class)
-    public void testPostuser(String userID, String userName, String fname,
-                             String lname, String useremail, String pwd, String ph)
+    public void testPostuser(String userID, String userName, String FirstName,
+                             String LastName, String Email, String Password, String ph)
     {
 
         User userPayload = new User();
 
         userPayload.setId((int) Double.parseDouble(userID));
         userPayload.setUsername(userName);
-        userPayload.setFirstname(fname);
-        userPayload.setLastname(lname);
-        userPayload.setEmail(useremail);
-        userPayload.setPassword(pwd);
+        userPayload.setFirstname(FirstName);
+        userPayload.setLastname(LastName);
+        userPayload.setEmail(Email);
+        userPayload.setPassword(Password);
         userPayload.setPhone(ph);
 
         Response response = UserEndPoints.createUser(userPayload);
